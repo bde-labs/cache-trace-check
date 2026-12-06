@@ -1,0 +1,8 @@
+{"policy":{"duplicate_directive":"first","heuristic_fraction":null,"initial_age":"newest","smaxage_vs_stale":"forbid","window_boundary":"exclusive"},
+"response":{"date":990,"headers":[["Cache-Control","max-age=14400, s-maxage=84000"],["Cloudflare-CDN-Cache-Control","max-age=24400"],["CDN-Cache-Control","max-age=18000"]],"status":200},
+"hops":[
+{"age_header_in":30,"events":[{"error":null,"now":1100,"stated":null}],"name":"edge","request":{"headers":[]},"request_time":1000,"response_time":1002,"shared":true,"target_list":["Cloudflare-CDN-Cache-Control","CDN-Cache-Control"]},
+{"age_header_in":30,"events":[{"error":null,"now":1100,"stated":null}],"name":"other-cdn","request":{"headers":[]},"request_time":1000,"response_time":1002,"shared":true,"target_list":["CDN-Cache-Control"]},
+{"age_header_in":30,"events":[{"error":null,"now":1100,"stated":null}],"name":"shared-proxy","request":{"headers":[]},"request_time":1000,"response_time":1002,"shared":true,"target_list":[]},
+{"age_header_in":30,"events":[{"error":null,"now":1100,"stated":null}],"name":"browser","request":{"headers":[]},"request_time":1000,"response_time":1002,"shared":false,"target_list":[]}
+]}
